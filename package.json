@@ -1,0 +1,14 @@
+{
+  "name": "toolkit",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "lint:js": "biome lint src/js",
+    "format:js": "biome format src/js --write",
+    "test:js": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.6.4",
+    "vitest": "^1.6.0"
+  }
+}
